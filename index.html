@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pós-Graduação em Regência com Ênfase em Educação Musical — FETES Polo Alpha</title>
+<meta name="description" content="Pós-Graduação em Regência com Ênfase em Educação Musical. EAD, 360h, certificado MEC. Aulas ao vivo com mestres da regência.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" defer></script>
+<style>
+/* ===== RESET & BASE ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #111;
+    background: #fff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* ===== CORES ===== */
+:root {
+    --azul-principal: #0A3A6B;
+    --azul-escuro: #062A4D;
+    --azul-medio: #1B5A8E;
+    --azul-claro: #E8F0F8;
+    --dourado: #C9A84C;
+    --dourado-claro: #E8D78A;
+    --dourado-escuro: #9A7C2E;
+    --branco: #ffffff;
+    --cinza-fundo: #F6F9FC;
+    --cinza-texto: #3A4A5E;
+}
+
+/* ===== TIPOGRAFIA ===== */
+h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; font-weight: 700; line-height: 1.2; }
+
+/* ===== BOTÕES ===== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 40px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+    letter-spacing: 0.5px;
+}
+.btn-dourado {
+    background: linear-gradient(135deg, var(--dourado) 0%, var(--dourado-escuro) 100%);
+    color: var(--azul-escuro);
+    box-shadow: 0 8px 25px rgba(201,168,76,0.35);
+}
+.btn-dourado:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(201,168,76,0.5);
+}
+.btn-outline {
+    background: transparent;
+    color: var(--dourado);
+    border: 2px solid var(--dourado);
+}
+.btn-outline:hover {
+    background: var(--dourado);
+    color: var(--azul-escuro);
+}
+.btn-azul {
+    background: linear-gradient(135deg, var(--azul-principal) 0%, var(--azul-escuro) 100%);
+    color: var(--branco);
+    box-shadow: 0 8px 25px rgba(10,58,107,0.35);
+}
+.btn-azul:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(10,58,107,0.5);
+}
+
+/* ===== ANIMAÇÕES SCROLL ===== */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-left.active { opacity: 1; transform: translateX(0); }
+.reveal-right {
+    opacity: 0;
+    transform: translateX(60px);
+    transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.reveal-right.active { opacity: 1; transform: translateX(0); }
+
+/* ===== HERO ===== */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-principal) 50%, var(--azul-medio) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 80px 20px 60px;
+}
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="1.5" fill="%23C9A84C" opacity="0.3"/><circle cx="80" cy="40" r="1" fill="%23C9A84C" opacity="0.2"/><circle cx="40" cy="70" r="1.2" fill="%23C9A84C" opacity="0.25"/><circle cx="70" cy="80" r="1" fill="%23C9A84C" opacity="0.15"/><circle cx="10" cy="60" r="1.5" fill="%23C9A84C" opacity="0.2"/><circle cx="90" cy="10" r="1" fill="%23C9A84C" opacity="0.2"/></svg>');
+    background-size: 200px 200px;
+    animation: floatParticle 20s linear infinite;
+    pointer-events: none;
+}
+@keyframes floatParticle {
+    0% { background-position: 0 0; }
+    100% { background-position: 200px 200px; }
+}
+.hero-wave-top {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 80px;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80"><path fill="%23C9A84C" fill-opacity="0.1" d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,0 L0,0 Z"></path></svg>');
+    background-size: cover;
+    opacity: 0.6;
+}
+.hero-wave-bottom {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 80px;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80"><path fill="%23C9A84C" fill-opacity="0.15" d="M0,40 C240,0 480,80 720,40 C960,0 1200,80 1440,40 L1440,80 L0,80 Z"></path></svg>');
+    background-size: cover;
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    text-align: center;
+    color: var(--branco);
+}
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,168,76,0.2);
+    border: 1px solid var(--dourado);
+    padding: 8px 24px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--dourado-claro);
+    margin-bottom: 30px;
+}
+.hero-badge i { font-size: 1rem; }
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 4.2rem);
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: var(--branco);
+    line-height: 1.15;
+}
+.hero h1 em {
+    font-style: italic;
+    color: var(--dourado-claro);
+}
+.hero-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-weight: 300;
+    margin-bottom: 40px;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+.hero-cta { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 50px; }
+.hero-cta .btn { font-size: 1.1rem; padding: 18px 45px; }
+
+.hero-icons {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+.hero-icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.hero-icon-item .icon-wrap {
+    width: 70px; height: 70px;
+    border-radius: 50%;
+    background: rgba(201,168,76,0.15);
+    border: 2px solid var(--dourado);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: var(--dourado);
+    animation: pulseIcon 2.5s ease-in-out infinite;
+}
+@keyframes pulseIcon {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.4); }
+    50% { box-shadow: 0 0 0 15px rgba(201,168,76,0); }
+}
+.hero-icon-item span { font-size: 0.75rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; opacity: 0.8; }
+
+/* Musical note decorations */
+.note-deco {
+    position: absolute;
+    font-size: 2rem;
+    color: rgba(201,168,76,0.2);
+    z-index: 1;
+    pointer-events: none;
+}
+.note-1 { top: 15%; left: 8%; animation: floatNote 6s ease-in-out infinite; }
+.note-2 { top: 60%; left: 5%; animation: floatNote 7s ease-in-out infinite 1s; }
+.note-3 { top: 20%; right: 10%; animation: floatNote 5s ease-in-out infinite 0.5s; }
+.note-4 { bottom: 25%; right: 7%; animation: floatNote 6.5s ease-in-out infinite 1.5s; }
+.note-5 { top: 50%; left: 2%; animation: floatNote 8s ease-in-out infinite 2s; }
+@keyframes floatNote {
+    0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.2; }
+    50% { transform: translateY(-20px) rotate(10deg); opacity: 0.4; }
+}
+
+/* ===== BARRA INFO ===== */
+.info-bar {
+    background: linear-gradient(135deg, var(--dourado) 0%, var(--dourado-escuro) 100%);
+    padding: 25px 20px;
+    position: relative;
+    z-index: 10;
+}
+.info-bar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--azul-escuro);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.info-item i { font-size: 1.3rem; color: var(--azul-escuro); }
+
+/* ===== MARQUEE ===== */
+.marquee-section {
+    background: var(--azul-escuro);
+    padding: 18px 0;
+    overflow: hidden;
+    border-top: 2px solid var(--dourado);
+    border-bottom: 2px solid var(--dourado);
+}
+.marquee-track {
+    display: flex;
+    gap: 60px;
+    animation: marquee 25s linear infinite;
+    white-space: nowrap;
+}
+.marquee-item {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--dourado-claro);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.marquee-item::before {
+    content: '♪';
+    color: var(--dourado);
+    font-size: 1.2rem;
+}
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* ===== SECTIONS GENERIC ===== */
+.section { padding: 80px 20px; position: relative; }
+.section-alt { background: var(--cinza-fundo); }
+.section-dark { background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-principal) 100%); color: var(--branco); }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+.section-header { text-align: center; margin-bottom: 60px; }
+.section-header h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 15px;
+    color: var(--azul-escuro);
+}
+.section-dark .section-header h2 { color: var(--branco); }
+.section-header .section-line {
+    width: 80px; height: 4px;
+    background: linear-gradient(90deg, var(--dourado), var(--dourado-escuro));
+    border-radius: 2px;
+    margin: 0 auto 20px;
+}
+.section-header p {
+    font-size: 1.15rem;
+    color: var(--cinza-texto);
+    max-width: 700px;
+    margin: 0 auto;
+}
+.section-dark .section-header p { color: rgba(255,255,255,0.8); }
+
+/* ===== DOR DO MERCADO ===== */
+.dor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+.dor-card {
+    background: var(--branco);
+    border-radius: 16px;
+    padding: 35px;
+    border-left: 4px solid var(--dourado);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+}
+.dor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+    border-left-color: var(--azul-principal);
+}
+.dor-card .icon-box {
+    width: 55px; height: 55px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--azul-principal), var(--azul-medio));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    color: var(--dourado);
+    margin-bottom: 18px;
+}
+.dor-card h4 { font-size: 1.15rem; color: var(--azul-escuro); margin-bottom: 10px; font-weight: 700; }
+.dor-card p { font-size: 0.95rem; color: var(--cinza-texto); line-height: 1.6; }
+
+/* ===== O QUE VAI APRENDER ===== */
+.aprender-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+}
+.aprender-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px 28px;
+    background: var(--branco);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(201,168,76,0.15);
+}
+.aprender-item:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    border-color: var(--dourado);
+}
+.aprender-item .check-icon {
+    width: 36px; height: 36px;
+    min-width: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--dourado), var(--dourado-escuro));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--azul-escuro);
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-top: 3px;
+}
+.aprender-item h4 { font-size: 1.05rem; color: var(--azul-escuro); margin-bottom: 6px; }
+.aprender-item p { font-size: 0.9rem; color: var(--cinza-texto); line-height: 1.5; }
+
+/* ===== CRONOGRAMA ===== */
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(180deg, var(--dourado), var(--dourado-escuro), var(--dourado));
+    border-radius: 2px;
+}
+.timeline-item {
+    position: relative;
+    padding: 30px 0 30px 40px;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.timeline-item:last-child { border-bottom: none; }
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -47px;
+    top: 36px;
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: var(--dourado);
+    border: 4px solid var(--branco);
+    box-shadow: 0 0 0 4px var(--dourado);
+    z-index: 2;
+}
+.timeline-item.available::before {
+    background: var(--azul-principal);
+    box-shadow: 0 0 0 4px var(--azul-principal);
+}
+.timeline-item .modulo-tag {
+    display: inline-block;
+    padding: 5px 16px;
+    background: linear-gradient(135deg, var(--dourado), var(--dourado-escuro));
+    color: var(--azul-escuro);
+    font-weight: 700;
+    font-size: 0.75rem;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.timeline-item.available .modulo-tag {
+    background: linear-gradient(135deg, var(--azul-principal), var(--azul-medio));
+    color: var(--branco);
+}
+.timeline-item h3 {
+    font-size: 1.35rem;
+    color: var(--azul-escuro);
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+.timeline-item .docente-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+.timeline-item .docente-info i { color: var(--dourado); font-size: 1rem; }
+.timeline-item .docente-info span {
+    font-weight: 600;
+    color: var(--azul-medio);
+    font-size: 1rem;
+}
+.timeline-item .data-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: var(--cinza-texto);
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+.timeline-item .data-info i { color: var(--dourado-escuro); }
+.timeline-item .descricao {
+    font-size: 0.95rem;
+    color: var(--cinza-texto);
+    line-height: 1.7;
+    padding: 12px 18px;
+    background: var(--cinza-fundo);
+    border-radius: 10px;
+    border-left: 3px solid var(--dourado);
+}
+
+/* ===== CORPO DOCENTE ===== */
+.docentes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+.docente-card {
+    background: var(--branco);
+    border-radius: 20px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+    border-top: 4px solid var(--dourado);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.docente-card::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 80px; height: 80px;
+    background: radial-gradient(circle, rgba(201,168,76,0.15) 0%, transparent 70%);
+    border-radius: 0 0 0 80px;
+}
+.docente-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+.docente-avatar {
+    width: 90px; height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--dourado), var(--dourado-escuro));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 2.2rem;
+    color: var(--azul-escuro);
+    border: 4px solid var(--azul-principal);
+    box-shadow: 0 4px 15px rgba(201,168,76,0.3);
+}
+.docente-card h3 { font-size: 1.35rem; color: var(--azul-escuro); margin-bottom: 8px; }
+.docente-card .titulo {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--dourado-escuro);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+    display: inline-block;
+    padding: 4px 14px;
+    background: rgba(201,168,76,0.15);
+    border-radius: 20px;
+}
+.docente-card .bio {
+    font-size: 0.92rem;
+    color: var(--cinza-texto);
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* ===== DIFERENCIAIS ===== */
+.diffs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+.diff-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,168,76,0.25);
+    border-radius: 16px;
+    padding: 35px 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.diff-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--dourado), transparent);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+}
+.diff-card:hover::after { transform: scaleX(1); }
+.diff-card:hover {
+    background: rgba(255,255,255,0.08);
+    border-color: var(--dourado);
+    transform: translateY(-5px);
+}
+.diff-card .diff-icon {
+    width: 65px; height: 65px;
+    border-radius: 50%;
+    background: rgba(201,168,76,0.15);
+    border: 2px solid var(--dourado);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: var(--dourado);
+    margin: 0 auto 20px;
+    animation: pulseFire 3s ease-in-out infinite;
+}
+@keyframes pulseFire {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.3); }
+    50% { box-shadow: 0 0 0 12px rgba(201,168,76,0); }
+}
+.diff-card h4 { font-size: 1.15rem; margin-bottom: 12px; color: var(--branco); }
+.diff-card p { font-size: 0.92rem; color: rgba(255,255,255,0.75); line-height: 1.6; }
+
+/* ===== MERCADO ===== */
+.mercado-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+.mercado-item {
+    background: var(--branco);
+    border-radius: 14px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+.mercado-item:hover {
+    border-color: var(--dourado);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.mercado-item .m-icon {
+    width: 55px; height: 55px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--azul-principal), var(--azul-medio));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    color: var(--dourado);
+    margin: 0 auto 15px;
+    border: 2px solid var(--dourado);
+}
+.mercado-item h4 { font-size: 1rem; color: var(--azul-escuro); font-weight: 600; }
+
+/* ===== PROVA SOCIAL ===== */
+.prova-stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+.stat-box {
+    text-align: center;
+}
+.stat-box .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--dourado);
+    line-height: 1;
+}
+.stat-box .stat-label {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.8);
+    font-weight: 500;
+    margin-top: 8px;
+}
+.prova-cta {
+    text-align: center;
+}
+.prova-cta a {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 40px;
+    background: linear-gradient(135deg, var(--dourado), var(--dourado-escuro));
+    color: var(--azul-escuro);
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(201,168,76,0.3);
+}
+.prova-cta a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(201,168,76,0.5);
+}
+
+/* ===== ESTRUTURA + INVESTIMENTO ===== */
+.estrutura-invest {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+@media (max-width: 768px) { .estrutura-invest { grid-template-columns: 1fr; } }
+
+.estrutura-box {
+    background: var(--branco);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+    border-left: 5px solid var(--dourado);
+}
+.estrutura-box h3 {
+    font-size: 1.5rem;
+    color: var(--azul-escuro);
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.estrutura-box h3 i { color: var(--dourado); font-size: 1.3rem; }
+.estrutura-list { list-style: none; }
+.estrutura-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    font-size: 1rem;
+    color: var(--cinza-texto);
+    font-weight: 500;
+}
+.estrutura-list li:last-child { border-bottom: none; }
+.estrutura-list li i { color: var(--dourado); font-size: 1.1rem; min-width: 20px; }
+
+.invest-box {
+    background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-principal) 100%);
+    border-radius: 20px;
+    padding: 40px;
+    color: var(--branco);
+    box-shadow: 0 10px 40px rgba(10,58,107,0.25);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+.invest-box::before {
+    content: '';
+    position: absolute;
+    top: -50px; right: -50px;
+    width: 150px; height: 150px;
+    background: radial-gradient(circle, rgba(201,168,76,0.2) 0%, transparent 70%);
+}
+.invest-box .invest-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--dourado-claro);
+    margin-bottom: 15px;
+}
+.invest-box .invest-valor {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--dourado);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+.invest-box .invest-parcela {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 25px;
+}
+.invest-box .invest-divider {
+    width: 60px; height: 3px;
+    background: var(--dourado);
+    border-radius: 2px;
+    margin: 0 auto 25px;
+}
+.invest-box .invest-avista {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--dourado-claro);
+    margin-bottom: 30px;
+}
+.invest-box .invest-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,168,76,0.2);
+    border: 1px solid var(--dourado);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--dourado-claro);
+    margin-bottom: 25px;
+}
+
+/* ===== CONTATO ===== */
+.contato-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+.contato-card {
+    background: var(--branco);
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+.contato-card:hover {
+    border-color: var(--dourado);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.contato-card .c-icon {
+    width: 60px; height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--azul-principal), var(--azul-medio));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--dourado);
+    margin: 0 auto 15px;
+    border: 2px solid var(--dourado);
+}
+.contato-card h4 { font-size: 1.1rem; color: var(--azul-escuro); margin-bottom: 8px; }
+.contato-card p { font-size: 0.9rem; color: var(--cinza-texto); font-weight: 500; }
+
+/* ===== CTA FINAL ===== */
+.cta-final {
+    position: relative;
+    overflow: hidden;
+}
+.cta-final::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text x="10" y="30" font-size="12" fill="%23C9A84C" opacity="0.08">♫</text><text x="60" y="60" font-size="10" fill="%23C9A84C" opacity="0.06">♪</text><text x="30" y="80" font-size="14" fill="%23C9A84C" opacity="0.05">♩</text></svg>');
+    background-size: 150px 150px;
+    pointer-events: none;
+}
+.cta-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+.cta-icon-circle {
+    width: 100px; height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--dourado), var(--dourado-escuro));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: var(--azul-escuro);
+    border: 4px solid var(--branco);
+    box-shadow: 0 6px 20px rgba(201,168,76,0.3);
+    animation: floatCircle 4s ease-in-out infinite alternate;
+}
+.cta-icon-circle:nth-child(2) { animation-delay: 0.5s; }
+.cta-icon-circle:nth-child(3) { animation-delay: 1s; }
+@keyframes floatCircle {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-10px); }
+}
+.cta-textos {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+.cta-textos p {
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+    font-weight: 600;
+    color: var(--dourado-claro);
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.cta-textos .cta-big {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    color: var(--branco);
+    margin-bottom: 30px;
+}
+.cta-final .btn { font-size: 1.2rem; padding: 20px 55px; }
+
+/* ===== FOOTER ===== */
+.footer {
+    background: var(--azul-escuro);
+    padding: 30px 20px;
+    text-align: center;
+    color: rgba(255,255,255,0.6);
+    font-size: 0.85rem;
+    border-top: 2px solid var(--dourado);
+}
+.footer .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--dourado);
+    margin-bottom: 8px;
+}
+
+/* ===== ALERTA URGÊNCIA ===== */
+.urgencia-bar {
+    background: linear-gradient(90deg, #8B0000, #B22222, #8B0000);
+    padding: 14px 20px;
+    text-align: center;
+    color: var(--branco);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.urgencia-bar i { color: var(--dourado); font-size: 1.2rem; animation: pulseUrg 1.5s ease-in-out infinite; }
+@keyframes pulseUrg { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+/* ===== PRINT STYLES ===== */
+@media print {
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    .hero { min-height: auto; padding: 50px 20px; page-break-inside: avoid; }
+    .marquee-section { display: none; }
+    .urgencia-bar { display: none; }
+    .section { padding: 40px 20px; page-break-inside: avoid; }
+    .btn { border: 2px solid var(--dourado); }
+    .reveal, .reveal-left, .reveal-right { opacity: 1 !important; transform: none !important; }
+    .dor-card, .aprender-item, .timeline-item, .docente-card, .diff-card, .mercado-item, .contato-card { page-break-inside: avoid; }
+    .estrutura-invest { page-break-inside: avoid; }
+    .timeline-item { page-break-inside: avoid; }
+    .aprender-item { page-break-inside: avoid; }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero-cta { flex-direction: column; align-items: center; }
+    .hero-icons { gap: 30px; }
+    .info-bar-inner { gap: 20px; }
+    .prova-stats { gap: 30px; }
+    .stat-box .stat-num { font-size: 2.5rem; }
+    .invest-box .invest-valor { font-size: 2.5rem; }
+    .cta-icons { gap: 20px; }
+    .cta-icon-circle { width: 70px; height: 70px; font-size: 1.8rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+    <div class="hero-wave-top"></div>
+    <div class="hero-wave-bottom"></div>
+    <div class="note-deco note-1">♫</div>
+    <div class="note-deco note-2">♪</div>
+    <div class="note-deco note-3">♩</div>
+    <div class="note-deco note-4">♬</div>
+    <div class="note-deco note-5">♭</div>
+    <div class="hero-content">
+        <div class="hero-badge reveal">
+            <i class="fas fa-crown"></i>
+            Pós-Graduação Certificada MEC
+        </div>
+        <h1 class="reveal">
+            Pós-Graduação em<br><em>Regência com Ênfase em<br>Educação Musical</em>
+        </h1>
+        <p class="hero-subtitle reveal">
+            Domine a arte da regência, transforme sua prática em ensino e lidere grupos musicais com técnica, didática e autoridade no mercado educacional e artístico.
+        </p>
+        <div class="hero-cta reveal">
+            <a href="#matricula" class="btn btn-dourado">
+                <i class="fas fa-graduation-cap"></i> Garanta sua Vaga
+            </a>
+            <a href="#cronograma" class="btn btn-outline">
+                <i class="fas fa-calendar-alt"></i> Ver Cronograma
+            </a>
+        </div>
+        <div class="hero-icons reveal">
+            <div class="hero-icon-item">
+                <div class="icon-wrap"><i class="fas fa-laptop"></i></div>
+                <span>100% EAD</span>
+            </div>
+            <div class="hero-icon-item">
+                <div class="icon-wrap"><i class="fas fa-clock"></i></div>
+                <span>360 Horas</span>
+            </div>
+            <div class="hero-icon-item">
+                <div class="icon-wrap"><i class="fas fa-video"></i></div>
+                <span>Aulas ao Vivo</span>
+            </div>
+            <div class="hero-icon-item">
+                <div class="icon-wrap"><i class="fas fa-certificate"></i></div>
+                <span>MEC</span>
+            </div>
+            <div class="hero-icon-item">
+                <div class="icon-wrap"><i class="fas fa-rocket"></i></div>
+                <span>Início Imediato</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ BARRA INFO ============ -->
+<div class="info-bar">
+    <div class="info-bar-inner">
+        <div class="info-item"><i class="fas fa-laptop"></i><span>Modalidade EAD</span></div>
+        <div class="info-item"><i class="fas fa-clock"></i><span>360 Horas de Formação</span></div>
+        <div class="info-item"><i class="fas fa-video"></i><span>Aulas ao Vivo + Gravadas</span></div>
+        <div class="info-item"><i class="fas fa-certificate"></i><span>Certificado MEC</span></div>
+        <div class="info-item"><i class="fas fa-play-circle"></i><span>Início Imediato</span></div>
+    </div>
+</div>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee-section">
+    <div class="marquee-track">
+        <div class="marquee-item">Regência Musical</div>
+        <div class="marquee-item">Educação Musical</div>
+        <div class="marquee-item">Liderança</div>
+        <div class="marquee-item">Performance</div>
+        <div class="marquee-item">Didática</div>
+        <div class="marquee-item">Orquestras</div>
+        <div class="marquee-item">Bandas</div>
+        <div class="marquee-item">Corais</div>
+        <div class="marquee-item">Metodologia</div>
+        <div class="marquee-item">Musicoterapia</div>
+        <div class="marquee-item">Regência Musical</div>
+        <div class="marquee-item">Educação Musical</div>
+        <div class="marquee-item">Liderança</div>
+        <div class="marquee-item">Performance</div>
+        <div class="marquee-item">Didática</div>
+        <div class="marquee-item">Orquestras</div>
+        <div class="marquee-item">Bandas</div>
+        <div class="marquee-item">Corais</div>
+        <div class="marquee-item">Metodologia</div>
+        <div class="marquee-item">Musicoterapia</div>
+    </div>
+</div>
+
+<!-- ============ DOR DO MERCADO ============ -->
+<section class="section" id="dor">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">Os Desafios que Regentes e Educadores Enfrentam</h2>
+            <p class="reveal">Você se identifica com algum desses cenários? A formação correta é o caminho para superar todos eles.</p>
+        </div>
+        <div class="dor-grid">
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-question-circle"></i></div>
+                <h4>Dificuldade em Comandar Grupos</h4>
+                <p>Regentes que sentem insegurança ao conduzir corais, bandas ou orquestras por falta de técnica consolidada e prática supervisionada.</p>
+            </div>
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-book-open"></i></div>
+                <h4>Leitura de Partituras Limitada</h4>
+                <p>Dificuldade em interpretar, analisar e aplicar partituras complexas na condução de ensaios e performances musicais.</p>
+            </div>
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-users"></i></div>
+                <h4>Falta de Metodologia de Ensaio</h4>
+                <p>Profissionais que improvisam nos ensaios sem estrutura pedagógica, comprometendo a evolução do grupo e a qualidade das apresentações.</p>
+            </div>
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-child"></i></div>
+                <h4>Desafios com Grupos Diversos</h4>
+                <p>Necessidade de adaptar técnicas de regência e ensino para crianças, adolescentes, adultos e idosos em contextos diferentes.</p>
+            </div>
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-chalkboard-teacher"></i></div>
+                <h4>Didática Sem Fundamentação</h4>
+                <p>Educadores musicais que precisam de base teórica e prática para planejar e aplicar práticas pedagógicas eficientes.</p>
+            </div>
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-brain"></i></div>
+                <h4>Escuta Musical Coletiva Fraca</h4>
+                <p>Dificuldade em desenvolver nos músicos a percepção auditiva coletiva necessária para performances coesas e expressivas.</p>
+            </div>
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-hand-paper"></i></div>
+                <h4>Gestualidade e Expressão</h4>
+                <p>Falta de desenvolvimento da expressividade gestual e da comunicação não-verbal essenciais para a regência inspiradora.</p>
+            </div>
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-project-diagram"></i></div>
+                <h4>Gestão de Projetos Musicais</h4>
+                <p>Regentes que precisam de competências para coordenar, planejar e liderar projetos musicais comunitários e institucionais.</p>
+            </div>
+            <div class="dor-card reveal">
+                <div class="icon-box"><i class="fas fa-university"></i></div>
+                <h4>Sem Certificação Reconhecida</h4>
+                <p>Profissionais que buscam uma certificação válida nacionalmente (MEC) para atuar em instituições de ensino e projetos culturais.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ O QUE VAI APRENDER ============ -->
+<section class="section section-alt" id="aprender">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">O Que Você Vai Aprender</h2>
+            <p class="reveal">Competências práticas e teóricas que transformarão sua atuação como regente e educador musical.</p>
+        </div>
+        <div class="aprender-grid">
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Técnicas de Regência Aplicadas</h4>
+                    <p>Regência para coros, bandas e orquestras com técnicas modernas e fundamentadas academicamente.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Liderança Musical e Condução de Grupos</h4>
+                    <p>Desenvolva habilidades de liderança para inspirar, motivar e conduzir grupos com autoridade e empatia.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Metodologia de Ensaio e Preparação</h4>
+                    <p>Estruture ensaios eficientes com metodologias ativas, otimizando o tempo e o resultado do grupo.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Leitura e Interpretação de Partituras</h4>
+                    <p>Análise harmônica, contraponto, forma musical e leitura avançada para regentes de alto nível.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Desenvolvimento da Escuta Musical</h4>
+                    <p>Fortaleça a percepção coletiva do grupo, criando performances coesas e expressivamente refinadas.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Didática Aplicada à Educação Musical</h4>
+                    <p>Planeje e aplique práticas pedagógicas musicais eficientes para diferentes públicos e contextos.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Expressividade Gestual e Comunicação</h4>
+                    <p>Desenvolva a gestualidade do regente como ferramenta de comunicação expressiva e técnica.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Repertório para Contexto Educacional</h4>
+                    <p>Seleção e aplicação de repertório adequado para cada faixa etária e objetivo pedagógico.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Formação de Grupos em Ambientes Escolares</h4>
+                    <p>Crie e organize grupos musicais em escolas, conservatórios e projetos educacionais com sucesso.</p>
+                </div>
+            </div>
+            <div class="aprender-item reveal">
+                <div class="check-icon"><i class="fas fa-check"></i></div>
+                <div>
+                    <h4>Musicoterapia e Inclusão</h4>
+                    <p>Aplique a música como ferramenta terapêutica e educativa em ambientes inclusivos e acessíveis.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CRONOGRAMA ============ -->
+<section class="section" id="cronograma">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">Cronograma Acadêmico</h2>
+            <p class="reveal">13 disciplinas estruturadas ao longo da formação, com aulas ao vivo e gravadas disponíveis na plataforma digital FETES.</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item reveal available">
+                <span class="modulo-tag">Já Disponível</span>
+                <h3>As Novas Tecnologias na Regência</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Roberto Farias e Prof. Fernando Britto</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>Aulas já disponíveis na plataforma</div>
+                <div class="descricao">Exploração das tecnologias digitais aplicadas à prática de regência, incluindo softwares de partitura, ferramentas de ensaio remoto e recursos tecnológicos para o regente moderno.</div>
+            </div>
+            <div class="timeline-item reveal available">
+                <span class="modulo-tag">Já Disponível</span>
+                <h3>Fundamentos da Gramática Musical</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Roberto Farias</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>Aulas já disponíveis na plataforma</div>
+                <div class="descricao">Estudo dos elementos estruturais da linguagem musical: leitura e escrita em partitura, figuras rítmicas, claves, compassos, escalas, intervalos, formação de acordes, tonalidade e campos harmônicos.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 2</span>
+                <h3>Teoria e Análise Musical Aplicadas à Regência de Bandas e Orquestras</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Roberto Farias</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>16 de Maio de 2026</div>
+                <div class="descricao">Análise dos aspectos teóricos da música com ênfase na regência de bandas e orquestras. Harmonia, contraponto, forma musical e preparação para interpretação e condução eficaz de obras.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 3</span>
+                <h3>Pedagogia Instrumental de Bandas</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Marcos Cesar Viana</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>13 de Junho de 2026</div>
+                <div class="descricao">Práticas pedagógicas voltadas para o ensino de instrumentos em bandas. Organização de ensaios, desenvolvimento técnico e musical dos músicos, e abordagens metodológicas para grupos instrumentais.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 4</span>
+                <h3>Pedagogia Instrumental de Orquestras</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Marcos Araújo</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>15 de Agosto de 2026</div>
+                <div class="descricao">Metodologias pedagógicas para o ensino de instrumentos em orquestras. Técnicas de ensino, organização de ensaios e trabalho coletivo dentro do contexto orquestral.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 5</span>
+                <h3>Musicologia</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Alex Lopes</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>12 de Setembro de 2026</div>
+                <div class="descricao">Estudo abrangente da música em contextos históricos, sociais, culturais e estéticos. Análise histórica, etnomusicologia, crítica musical e pesquisa acadêmica na área musical.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 6</span>
+                <h3>Metodologia da Pesquisa</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Marcos Araújo</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>17 de Outubro de 2026</div>
+                <div class="descricao">Técnicas de pesquisa aplicadas à música e educação musical. Coleta e análise de dados, orientação para desenvolvimento de projetos de pesquisa e aprimoramento da prática pedagógica.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 7</span>
+                <h3>Musicoterapia e Educação Musical Inclusiva</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestrina Lilian Hubner</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>07 de Novembro de 2026</div>
+                <div class="descricao">Aplicação da musicoterapia na educação musical inclusiva. Música como ferramenta terapêutica e educativa para inclusão e desenvolvimento de pessoas com diferentes necessidades.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 8</span>
+                <h3>Desenvolvimento de Habilidades Vocais e Instrumentais para Grupos Diversos</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Christian Rodrigues</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>05 de Dezembro de 2026</div>
+                <div class="descricao">Técnicas de desenvolvimento vocal e instrumental adaptadas a grupos diversos: crianças, adolescentes, adultos e idosos. Consideração das especificidades de cada faixa etária e contexto.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 9</span>
+                <h3>Prática I: Regência para Corais Infantis, Juvenis e de Idosos</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Luiz Del Rey</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>20 de Fevereiro de 2027</div>
+                <div class="descricao">Prática de regência com foco na direção de corais infantojuvenis e de idosos. Particularidades vocais e pedagógicas de cada faixa etária, desenvolvimento vocal e coesão grupal.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 10</span>
+                <h3>Prática II: Direção e Coordenação de Bandas e Orquestras em Ambientes Educacionais</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Christian Rodrigues</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>20 de Março de 2027</div>
+                <div class="descricao">Regência e coordenação de bandas e orquestras em contextos educacionais. Habilidades de liderança, performance e coordenação eficaz do grupo em ambientes de ensino.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 11</span>
+                <h3>Didática e Metodologia para a Educação Musical Infantil e Juvenil</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestrina Eliane Couto</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>24 de Abril de 2027</div>
+                <div class="descricao">Metodologias de ensino de música para crianças e adolescentes. Desenvolvimento cognitivo, emocional e social dos alunos e escolha de repertório adequado para cada etapa.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 12</span>
+                <h3>Introdução à Regência Musical: Técnicas e Práticas para Corais, Bandas e Orquestras</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Christian Rodrigues</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>22 de Maio de 2027</div>
+                <div class="descricao">Técnicas de regência aplicadas a diferentes grupos musicais. Leitura de partituras, coordenação de ensaios e comunicação com os músicos. Abordagem prática para liderança e direção musical.</div>
+            </div>
+            <div class="timeline-item reveal">
+                <span class="modulo-tag">Módulo 13 — Avaliação Final</span>
+                <h3>Avaliação Final: Prática de Regência e Ensino Musical</h3>
+                <div class="docente-info"><i class="fas fa-user-tie"></i><span>Maestro Marcos Araújo</span></div>
+                <div class="data-info"><i class="far fa-calendar"></i>19 de Junho de 2027</div>
+                <div class="descricao">Integração de todos os conhecimentos adquiridos. Regência de grandes projetos e concertos, aplicando habilidades de liderança, técnica e interpretação em performance avançada com coesão grupal.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CORPO DOCENTE ============ -->
+<section class="section section-alt" id="docentes">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">Corpo Docente Especializado</h2>
+            <p class="reveal">Mestres da regência e da educação musical que trazem experiência prática, autoridade técnica e domínio pedagógico para sua formação.</p>
+        </div>
+        <div class="docentes-grid">
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Maestro Roberto Farias</h3>
+                <span class="titulo">Regência & Teoria Musical</span>
+                <div class="bio">
+                    Especialista em regência e teoria musical. Ministra as disciplinas de Fundamentos da Gramática Musical, Teoria e Análise Musical Aplicadas à Regência e As Novas Tecnologias na Regência. Referência em formação técnica e teórica para regentes.
+                </div>
+            </div>
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Prof. Fernando Britto</h3>
+                <span class="titulo">Compositor & Tecnologia Musical</span>
+                <div class="bio">
+                    Professor e compositor atuante na disciplina de As Novas Tecnologias na Regência. Experiência em integração de recursos tecnológicos à prática musical e composição contemporânea aplicada à educação.
+                </div>
+            </div>
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Maestro Marcos Cesar Viana</h3>
+                <span class="titulo">Pedagogia de Bandas</span>
+                <div class="bio">
+                    Especialista em pedagogia instrumental para bandas. Ministra a disciplina de Pedagogia Instrumental de Bandas, com vasta experiência em organização de ensaios, desenvolvimento técnico e metodologias para grupos instrumentais.
+                </div>
+            </div>
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Maestro Marcos Araújo</h3>
+                <span class="titulo">Orquestras, Pesquisa & Performance</span>
+                <div class="bio">
+                    Docente das disciplinas de Pedagogia Instrumental de Orquestras, Metodologia da Pesquisa e Avaliação Final de Prática de Regência. Referência em formação orquestral, pesquisa acadêmica e performance de regência avançada.
+                </div>
+            </div>
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Maestro Alex Lopes</h3>
+                <span class="titulo">Musicologia</span>
+                <div class="bio">
+                    Especialista em musicologia com abordagem histórica, cultural e estética. Responsável pela disciplina de Musicologia, oferecendo ferramentas para compreender a música como fenômeno cultural e interdisciplinar.
+                </div>
+            </div>
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Maestrina Lilian Hubner</h3>
+                <span class="titulo">Musicoterapia & Inclusão</span>
+                <div class="bio">
+                    Especialista em musicoterapia e educação musical inclusiva. Ministra a disciplina de Musicoterapia e Educação Musical Inclusiva, com foco na aplicação da música como ferramenta terapêutica e educativa para diferentes necessidades.
+                </div>
+            </div>
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Maestro Christian Rodrigues</h3>
+                <span class="titulo">Regência Prática & Coordenação</span>
+                <div class="bio">
+                    Docente das disciplinas de Desenvolvimento de Habilidades Vocais e Instrumentais, Prática II de Direção de Bandas e Orquestras, e Introdução à Regência Musical. Experiência em formação prática e condução de grupos musicais diversos.
+                </div>
+            </div>
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Maestro Luiz Del Rey</h3>
+                <span class="titulo">Regência Coral</span>
+                <div class="bio">
+                    Especialista em regência coral para grupos de diferentes idades. Ministra a disciplina de Prática I de Regência para Corais Infantis, Juvenis e de Idosos, com domínio das particularidades vocais e pedagógicas de cada faixa etária.
+                </div>
+            </div>
+            <div class="docente-card reveal">
+                <div class="docente-avatar"><i class="fas fa-user-tie"></i></div>
+                <h3>Maestrina Eliane Couto</h3>
+                <span class="titulo">Didática Infantil e Juvenil</span>
+                <div class="bio">
+                    Especialista em didática e metodologia para educação musical infantil e juvenil. Ministra a disciplina de Didática e Metodologia para a Educação Musical Infantil e Juvenil, com foco em desenvolvimento cognitivo, emocional e social.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ DIFERENCIAIS ============ -->
+<section class="section section-dark" id="diferenciais">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">Por Que Escolher Esta Pós-Graduação?</h2>
+            <p class="reveal">Diferenciais que colocam esta formação à frente de qualquer outra no mercado da regência e educação musical.</p>
+        </div>
+        <div class="diffs-grid">
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Aulas ao Vivo com Interação Direta</h4>
+                <p>Participe de aulas ao vivo com interação direta com os mestres, tirando dúvidas e aprofundando seu aprendizado em tempo real.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Gravações Disponíveis 24 Horas</h4>
+                <p>Todas as aulas ficam gravadas na plataforma digital FETES para consulta ilimitada, permitindo que você estude no seu próprio ritmo.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Formação Prática e Aplicada</h4>
+                <p>Conteúdo com foco na prática real de regência, ensino e coordenação de grupos musicais, não apenas teoria abstrata.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Certificação Reconhecida pelo MEC</h4>
+                <p>Diploma válido nacionalmente, essencial para atuação em instituições de ensino, projetos culturais e concursos públicos.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Corpo Docente Especializado</h4>
+                <p>Mestres atuantes na regência e educação musical, com experiência real em orquestras, bandas, corais e projetos educacionais.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Flexibilidade Total de Estudo</h4>
+                <p>Modalidade EAD com aulas ao vivo e gravadas, permitindo que você concilie estudo, trabalho e vida pessoal.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Conteúdo Alinhado ao Mercado</h4>
+                <p>Disciplinas planejadas para atender às demandas reais do mercado musical e educacional, com foco em empregabilidade.</p>
+            </div>
+            <div class="diff-card reveal">
+                <div class="diff-icon"><i class="fas fa-fire"></i></div>
+                <h4>Educação e Performance em Um Só Curso</h4>
+                <p>Formação completa que integra técnica de regência, liderança musical e didática aplicada, preparando você para múltiplos cenários.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ MERCADO ============ -->
+<section class="section" id="mercado">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">Onde Você Pode Atuar</h2>
+            <p class="reveal">O mercado para regentes e educadores musicais qualificados é amplo, diverso e em constante crescimento.</p>
+        </div>
+        <div class="mercado-grid">
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-school"></i></div>
+                <h4>Escolas de Música</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-university"></i></div>
+                <h4>Conservatórios</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-users"></i></div>
+                <h4>Corais Profissionais e Amadores</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-drum"></i></div>
+                <h4>Bandas Sinfônicas e Marciais</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-guitar"></i></div>
+                <h4>Orquestras</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-hands-helping"></i></div>
+                <h4>Projetos Sociais e Culturais</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-chalkboard"></i></div>
+                <h4>Instituições de Ensino</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-church"></i></div>
+                <h4>Igrejas e Instituições Religiosas</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-tasks"></i></div>
+                <h4>Coordenação Musical</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-palette"></i></div>
+                <h4>Direção Artística e Musical</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-music"></i></div>
+                <h4>Projetos Comunitários</h4>
+            </div>
+            <div class="mercado-item reveal">
+                <div class="m-icon"><i class="fas fa-globe"></i></div>
+                <h4>Consultoria Musical</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ PROVA SOCIAL ============ -->
+<section class="section section-dark" id="prova">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">Prova Social</h2>
+            <p class="reveal">Números e depoimentos que comprovam a excelência da nossa formação.</p>
+        </div>
+        <div class="prova-stats">
+            <div class="stat-box reveal">
+                <div class="stat-num">10.000+</div>
+                <div class="stat-label">Alunos Certificados</div>
+            </div>
+            <div class="stat-box reveal">
+                <div class="stat-num">360h</div>
+                <div class="stat-label">Carga Horária</div>
+            </div>
+            <div class="stat-box reveal">
+                <div class="stat-num">13</div>
+                <div class="stat-label">Disciplinas</div>
+            </div>
+            <div class="stat-box reveal">
+                <div class="stat-num">9</div>
+                <div class="stat-label">Mestres do Corpo Docente</div>
+            </div>
+        </div>
+        <div class="prova-cta reveal">
+            <a href="https://www.instagram.com/stories/highlights/18031168967084663/" target="_blank" rel="noopener">
+                <i class="fab fa-instagram"></i> Veja os Feedbacks dos Alunos no Instagram
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ ESTRUTURA + INVESTIMENTO ============ -->
+<section class="section section-alt" id="investimento">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">Estrutura do Curso e Investimento</h2>
+            <p class="reveal">Conheça a estrutura completa da formação e as condições para iniciar sua jornada.</p>
+        </div>
+        <div class="estrutura-invest">
+            <div class="estrutura-box reveal">
+                <h3><i class="fas fa-sitemap"></i> Estrutura do Curso</h3>
+                <ul class="estrutura-list">
+                    <li><i class="fas fa-check-circle"></i> 360 horas de formação completa</li>
+                    <li><i class="fas fa-check-circle"></i> Modalidade EAD (Ensino a Distância)</li>
+                    <li><i class="fas fa-check-circle"></i> Aulas ao vivo + gravações disponíveis</li>
+                    <li><i class="fas fa-check-circle"></i> 13 disciplinas estruturadas</li>
+                    <li><i class="fas fa-check-circle"></i> Metodologia prática e aplicada</li>
+                    <li><i class="fas fa-check-circle"></i> Horas complementares obrigatórias</li>
+                    <li><i class="fas fa-check-circle"></i> Produção de artigo científico</li>
+                    <li><i class="fas fa-check-circle"></i> Aulas já disponíveis na plataforma</li>
+                    <li><i class="fas fa-check-circle"></i> Portal do Aluno FETES</li>
+                    <li><i class="fas fa-check-circle"></i> Certificação reconhecida pelo MEC</li>
+                </ul>
+            </div>
+            <div class="invest-box reveal">
+                <div class="invest-label">Investimento</div>
+                <div class="invest-valor">R$ 499</div>
+                <div class="invest-parcela">1 + 3x de R$ 125,00</div>
+                <div class="invest-divider"></div>
+                <div class="invest-avista">ou R$ 350,00 à vista</div>
+                <div class="invest-badge"><i class="fas fa-tag"></i> Condição Especial</div>
+                <a href="#matricula" class="btn btn-dourado" style="width:100%">
+                    <i class="fas fa-graduation-cap"></i> Quero Me Matricular
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ URGÊNCIA ============ -->
+<div class="urgencia-bar">
+    <i class="fas fa-exclamation-triangle"></i>
+    <span>⚠️ INÍCIO IMEDIATO — VAGAS LIMITADAS</span>
+</div>
+
+<!-- ============ MATRÍCULA / CONTATO ============ -->
+<section class="section" id="matricula">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-line reveal"></div>
+            <h2 class="reveal">Garanta Sua Matrícula</h2>
+            <p class="reveal">Entre em contato agora mesmo e dê o primeiro passo para se tornar um regente completo.</p>
+        </div>
+        <div class="contato-grid">
+            <a href="https://wa.me/c/5511972425302" class="contato-card reveal" target="_blank" rel="noopener">
+                <div class="c-icon"><i class="fab fa-whatsapp"></i></div>
+                <h4>WhatsApp</h4>
+                <p>+55 11 97242-5302</p>
+            </a>
+            <a href="https://instagram.com/instituto__alpha" class="contato-card reveal" target="_blank" rel="noopener">
+                <div class="c-icon"><i class="fab fa-instagram"></i></div>
+                <h4>Instagram</h4>
+                <p>@instituto__alpha</p>
+            </a>
+            <a href="mailto:polo.alpha@fetes.edu.br" class="contato-card reveal">
+                <div class="c-icon"><i class="fas fa-envelope"></i></div>
+                <h4>E-mail</h4>
+                <p>polo.alpha@fetes.edu.br</p>
+            </a>
+            <a href="https://www.fetes.edu.br" class="contato-card reveal" target="_blank" rel="noopener">
+                <div class="c-icon"><i class="fas fa-globe"></i></div>
+                <h4>Site</h4>
+                <p>www.fetes.edu.br</p>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="section section-dark cta-final" id="cta">
+    <div class="section-inner">
+        <div class="cta-icons">
+            <div class="cta-icon-circle reveal"><i class="fas fa-music"></i></div>
+            <div class="cta-icon-circle reveal"><i class="fas fa-chalkboard-teacher"></i></div>
+            <div class="cta-icon-circle reveal"><i class="fas fa-rocket"></i></div>
+        </div>
+        <div class="cta-textos">
+            <p class="reveal">🎼 LIDERE A MÚSICA COM CONHECIMENTO E SEGURANÇA.</p>
+            <p class="reveal">🎤 TRANSFORME SUA PRÁTICA EM ENSINO.</p>
+            <p class="reveal">🚀 TORNE-SE UM REGENTE COMPLETO PARA O MERCADO MUSICAL E EDUCACIONAL.</p>
+            <div class="cta-big reveal">
+                Desenvolva técnica, liderança e didática para atuar com excelência na formação e condução de grupos musicais.
+            </div>
+        </div>
+        <div style="text-align:center" class="reveal">
+            <a href="https://wa.me/c/5511972425302" class="btn btn-dourado" target="_blank" rel="noopener">
+                <i class="fab fa-whatsapp"></i> Fale Conosco no WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer-brand">FETES — Polo Alpha</div>
+    <p>Pós-Graduação em Regência com Ênfase em Educação Musical | Faculdade FETES — Certificação MEC</p>
+    <p style="margin-top:6px; font-size:0.8rem; opacity:0.7;">© 2026 Todos os direitos reservados.</p>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script>
+// Scroll reveal
+const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+        }
+    });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+revealElements.forEach(el => revealObserver.observe(el));
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    });
+});
+</script>
+</body>
+</html>
